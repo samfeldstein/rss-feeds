@@ -5,6 +5,12 @@
     <link>https://gwern.net/newsletter</link>
     <description>Monthly newsletters from Gwern.net</description>
     <item>
+      <title>November 2026 News</title>
+      <link>https://gwern.net/newsletter/2026/11</link>
+      <guid isPermaLink="true">https://gwern.net/newsletter/2026/11</guid>
+      <pubDate>Sun, 01 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>October 2026 News</title>
       <link>https://gwern.net/newsletter/2026/10</link>
       <guid isPermaLink="true">https://gwern.net/newsletter/2026/10</guid>
