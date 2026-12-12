@@ -4,5 +4,5 @@ Scraped RSS feeds for sites without one, updated weekly by a GitHub Action and h
 
 ## Open
 
-- Whether the weekly Action is still succeeding: unchecked. The local copy's last commit is 2026-10-13, and the Action commits on GitHub, so pull before working here.
+- Whether the weekly Action is still succeeding: unchecked. The local copy is 2 commits behind GitHub (checked 2026-12-12; the Action commits there), so pull before working or pushing here.
 - No other open items found.
