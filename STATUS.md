@@ -4,6 +4,6 @@ Scraped RSS feeds for sites without one, updated weekly by a GitHub Action and h
 
 ## Open
 
-- Whether the weekly Action is still succeeding: unchecked (`gh run list` needs the sandbox off; sent to the approvals session 2026-12-13, no result yet). The Action commits only when a feed changes, so the gap in "Update RSS feeds" commits (2026-11-02, then 2026-12-07) doesn't by itself mean a failure.
+- The weekly Action is succeeding: its last 8 scheduled runs (2026-10-19 to 2026-12-07) all succeeded (`gh run list`, checked 2026-12-13). It commits only when a feed changes.
 - The local copy matches GitHub (checked 2026-12-13). The Action commits there, so pull before working or pushing here.
-- No other open items found.
+- No other open items.
